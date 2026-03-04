@@ -1,7 +1,6 @@
 import { useEffect, useState } from 'react'
 import { supabase } from './supabaseClient'
 
-
 function App() {
   const [datos, setDatos] = useState([])
 
